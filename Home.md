@@ -1,5 +1,5 @@
 # Recordings
-- [2023.09.27] (https://zoom.us/rec/share/RV02bh2G6wVPfBaUejIDAGbMPLUJAm4rnKevpFb0vnI7LA7zsVxDhR42M82mq03f.4pbOX0IlyAoPiPnV)
+- [2023.09.27](https://zoom.us/rec/share/RV02bh2G6wVPfBaUejIDAGbMPLUJAm4rnKevpFb0vnI7LA7zsVxDhR42M82mq03f.4pbOX0IlyAoPiPnV)
 - [2023.09.13](https://zoom.us/rec/share/E1iXVQU-bCOsPZ1d25jZ6TLbq6yIpEAjXGIzG6G8dmZmWUE5-WbYXluWzMt5dFg.BoBUrMj8acegTUHP)
 - [2023.08.30](https://zoom.us/rec/share/-EB5dfB80CVhV1tuyxC3uWDoWSv5Oi-lxRvezCZB_4I6EdUagU_mOhXBxPNjgMAq.xvdGE4kvLKXPBB5Z)
 - [2023.08.16](https://zoom.us/rec/share/PYjocg47xOliqKUX5yHV0e5LDpT_zRldYVB05FpD01zHe6kZz4xSdP4aT9WX-zz-.upmfVMq2UpddSF9d)
