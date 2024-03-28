@@ -1,5 +1,10 @@
 # Recordings
-- [2024.01.14](https://zoom.us/rec/share/TIiDGbjXk6LS1aroBgTlS4PoFGN-1IdYIfUMSndry02rpsHMZifcv1TdQcA_1Xmq.AetRE9trhYsEaQSG)
+- [2024.03.27](https://zoom.us/rec/share/GdHV-ps-_-o178zjtYkaJObR_d7EfAqdGMP7SPLTkdiQHQAsmiSxHSNaQic67Qgc.iZUDUOw9wD9kwe8o)
+- [2024.03.13](https://zoom.us/rec/share/lQ5u4RLvJG3lqQYmyBUFlCvhuMg3ZX4OjnGrjYgsKfbP28vxN9K6Af2umkajDJop.JPWnUmGEmfdwmdP_)
+- [2024.02.28](https://zoom.us/rec/share/0pIPUssegV87EKlR5WtNR-0yFdW2VZqSRriUUomnyk1MYyyNtQHFmxJAO0LggP3b.m2_agotBap80nHay)
+- [2024.02.14](https://zoom.us/rec/share/TIiDGbjXk6LS1aroBgTlS4PoFGN-1IdYIfUMSndry02rpsHMZifcv1TdQcA_1Xmq.AetRE9trhYsEaQSG)
+- [2024.01.31](https://zoom.us/rec/share/3uwjJ7_bfC2NXlBId4GCSyeFLRmt5u9Kc1VduAcm0u7lNEnvoj-i31burcM8BJ0a.dG8MG7JZFX75l1qQ)
+- [2024.01.17](https://zoom.us/rec/share/TIiDGbjXk6LS1aroBgTlS4PoFGN-1IdYIfUMSndry02rpsHMZifcv1TdQcA_1Xmq.AetRE9trhYsEaQSG)
 - [2024.01.31](https://zoom.us/rec/share/3uwjJ7_bfC2NXlBId4GCSyeFLRmt5u9Kc1VduAcm0u7lNEnvoj-i31burcM8BJ0a.dG8MG7JZFX75l1qQ)
 - [2023.09.27](https://zoom.us/rec/share/RV02bh2G6wVPfBaUejIDAGbMPLUJAm4rnKevpFb0vnI7LA7zsVxDhR42M82mq03f.4pbOX0IlyAoPiPnV)
 - [2023.09.13](https://zoom.us/rec/share/E1iXVQU-bCOsPZ1d25jZ6TLbq6yIpEAjXGIzG6G8dmZmWUE5-WbYXluWzMt5dFg.BoBUrMj8acegTUHP)
